@@ -29,7 +29,7 @@ to check your work.
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:**
+- **Scenario with no automated evidence:** 003-FR-018-review
+- **Why it matters:** Missing fax pages may not be detected and reported to the intake supervisor, creating incomplete-document and processing risk.
+- **Unconfirmed capability:** An upstream system can provide the document classification result and member/claim match flags.
+- **Who could confirm it:** Engineering lead for the upstream document classification/integration service.
